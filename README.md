@@ -10,7 +10,7 @@ Context-aware Enter key for the pi prompt editor.
 | Single-line slash command (`/quit`, `/model ...`) | Submits normally | Submits |
 | Single-line bash command (`!ls`, `!!cmd`) | Submits normally | Submits |
 
-- Command detection uses the raw editor text: first character must be `/` or `!`, and the text must be a single line. Leading whitespace makes it normal prompt text.
+- Command detection requires single-line text and ignores leading whitespace for both `/` and `!` commands.
 - With an autocomplete menu open, Enter accepts the selected completion as usual; Ctrl+Enter applies the completion and then submits.
 - Only the main prompt editor is affected. Extension dialogs are unchanged.
 - Applies on `session_start` and restores the previous editor factory on `session_shutdown`.

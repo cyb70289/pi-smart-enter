@@ -8,7 +8,9 @@ import { matchesKey } from "@earendil-works/pi-tui";
 type EditorFactory = NonNullable<ReturnType<ExtensionUIContext["getEditorComponent"]>>;
 
 function isCommandInput(text: string): boolean {
-	return !text.includes("\n") && (text.startsWith("/") || text.startsWith("!"));
+	if (text.includes("\n")) return false;
+	const trimmed = text.trimStart();
+	return trimmed.startsWith("/") || trimmed.startsWith("!");
 }
 
 class SmartEnterEditor extends CustomEditor {
