@@ -1,0 +1,18 @@
+{
+  "name": "pi-smart-enter",
+  "version": "0.1.0",
+  "description": "Smart Enter key behavior for the pi prompt editor",
+  "keywords": [
+    "pi-package"
+  ],
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./extensions/smart-enter.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
